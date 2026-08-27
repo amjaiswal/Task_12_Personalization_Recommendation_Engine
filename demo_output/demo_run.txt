@@ -1,0 +1,112 @@
+
+==============================================================================
+STEP 1-2 · Load catalog + train hybrid model on chronological train split
+==============================================================================
+candidates=600 jobs=350 companies=55
+train interactions=17736  held-out test interactions=4434
+
+==============================================================================
+STEP 3 · Worked example: candidate -> jobs, with reasons
+==============================================================================
+Candidate U0000: cluster=sales, seniority=intern, location=Chennai, skills=django;excel;sales;salesforce
+  -> J0111 | Account Executive @ C022 (score=0.9051)
+     why: shares skills: excel, sales, salesforce; role area match (sales); location compatible; seniority level matches; similar candidates who applied to J0342 also applied here
+  -> J0244 | Enterprise AE @ C042 (score=0.8325)
+     why: shares skills: excel, sales, salesforce; role area match (sales); location compatible; similar candidates who applied to J0342 also applied here
+  -> J0029 | Enterprise AE @ C031 (score=0.8938)
+     why: shares skills: excel, sales, salesforce; role area match (sales); location compatible; seniority level matches; similar candidates who applied to J0342 also applied here
+  -> J0040 | Enterprise AE @ C051 (score=0.8932)
+     why: shares skills: excel, sales, salesforce; role area match (sales); location compatible; seniority level matches; similar candidates who applied to J0342 also applied here
+  -> J0013 | Enterprise AE @ C024 (score=0.8897)
+     why: shares skills: excel, sales, salesforce; role area match (sales); location compatible; seniority level matches; similar candidates who applied to J0342 also applied here
+
+==============================================================================
+STEP 4 · Worked example: job -> candidates, with reasons
+==============================================================================
+Job J0000: Data Scientist @ C010 cluster=data seniority=junior skills=airflow;gcp;nlp;pytorch;spark;tableau;tensorflow
+  -> U0146 | data/mid (score=0.828)
+     why: shares skills: airflow, pytorch, tableau, tensorflow; role area match (data); location compatible; seniority level matches; profile overlaps with candidates who succeeded in similar roles
+  -> U0177 | data/junior (score=0.815)
+     why: shares skills: nlp, pytorch, spark, tensorflow; role area match (data); location compatible; seniority level matches; profile overlaps with candidates who succeeded in similar roles
+  -> U0294 | data/intern (score=0.7636)
+     why: shares skills: airflow, spark, tableau; role area match (data); location compatible; seniority level matches; profile overlaps with candidates who succeeded in similar roles
+  -> U0379 | data/junior (score=0.8242)
+     why: shares skills: airflow, nlp, tableau, tensorflow; role area match (data); location compatible; seniority level matches; profile overlaps with candidates who succeeded in similar roles
+  -> U0550 | data/mid (score=0.8136)
+     why: shares skills: airflow, pytorch, spark, tableau; role area match (data); location compatible; seniority level matches; profile overlaps with candidates who succeeded in similar roles
+
+==============================================================================
+STEP 5 · Offline eval: hybrid vs popularity baseline (held-out test split)
+==============================================================================
+train interactions=17736  test (held-out) interactions=4434
+{
+  "k": 10,
+  "direction": {
+    "candidate_to_job": {
+      "hybrid_mmr": {
+        "precision_at_k": 0.1519,
+        "coverage_at_k": 0.8857,
+        "diversity_at_k": 0.2374
+      },
+      "hybrid_plain_no_diversify": {
+        "precision_at_k": 0.1617,
+        "coverage_at_k": 0.8114,
+        "diversity_at_k": 0.1142
+      },
+      "popularity_baseline": {
+        "precision_at_k": 0.021,
+        "coverage_at_k": 0.0286,
+        "diversity_at_k": 0.6844
+      },
+      "n_evaluated_candidates": 214
+    },
+    "job_to_candidate": {
+      "hybrid_mmr": {
+        "precision_at_k": 0.0401,
+        "coverage_at_k": 0.795,
+        "diversity_at_k": 0.2526
+      },
+      "hybrid_plain_no_diversify": {
+        "precision_at_k": 0.0425,
+        "coverage_at_k": 0.7417,
+        "diversity_at_k": 0.1183
+      },
+      "popularity_baseline": {
+        "precision_at_k": 0.0009,
+        "coverage_at_k": 0.0167,
+        "diversity_at_k": 0.7372
+      },
+      "n_evaluated_jobs": 327
+    }
+  }
+}
+
+Summary (hybrid+MMR is what's actually served):
+  candidate->job  precision@10  hybrid=0.1519 vs baseline=0.021 (7.2x)
+  candidate->job  coverage@10   hybrid=0.8857 vs baseline=0.0286
+  candidate->job  diversity@10  hybrid+MMR=0.2374 vs hybrid-no-MMR=0.1142 vs baseline=0.6844
+  job->candidate  precision@10  hybrid=0.0401 vs baseline=0.0009
+  job->candidate  coverage@10   hybrid=0.795 vs baseline=0.0167
+  note: baseline's diversity number looks 'better' only because it recommends
+  near-random unrelated jobs to everyone - see experiments/experiment_log.md
+  for the full MMR trade-off analysis and why precision+coverage, not diversity
+  in isolation, is the deciding bar.
+
+==============================================================================
+STEP 6 · Serving path: normal request, then break it on purpose
+==============================================================================
+Normal request: degraded=False latency_ms=2.23 within_slo=True
+Forced-outage request: degraded=True latency_ms=0.01 within_slo=True
+Fallback recommendations (platform-wide trending, not personalized):
+  -> J0278  (fallback: trending jobs platform-wide)
+  -> J0216  (fallback: trending jobs platform-wide)
+  -> J0321  (fallback: trending jobs platform-wide)
+
+==============================================================================
+DONE
+==============================================================================
+Recommendation API contract for hand-off to Frontend:
+  GET /recommend/jobs?candidate_id=<id>&k=<n>
+  GET /recommend/candidates?job_id=<id>&k=<n>
+  Every response includes: recommendations[], degraded, latency_ms, within_slo
+  See README.md 'Hand-off' section for the full contract + how to run the server.

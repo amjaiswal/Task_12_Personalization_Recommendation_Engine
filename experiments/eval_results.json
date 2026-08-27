@@ -1,0 +1,41 @@
+{
+  "k": 10,
+  "direction": {
+    "candidate_to_job": {
+      "hybrid_mmr": {
+        "precision_at_k": 0.1519,
+        "coverage_at_k": 0.8857,
+        "diversity_at_k": 0.2374
+      },
+      "hybrid_plain_no_diversify": {
+        "precision_at_k": 0.1617,
+        "coverage_at_k": 0.8114,
+        "diversity_at_k": 0.1142
+      },
+      "popularity_baseline": {
+        "precision_at_k": 0.021,
+        "coverage_at_k": 0.0286,
+        "diversity_at_k": 0.6844
+      },
+      "n_evaluated_candidates": 214
+    },
+    "job_to_candidate": {
+      "hybrid_mmr": {
+        "precision_at_k": 0.0401,
+        "coverage_at_k": 0.795,
+        "diversity_at_k": 0.2526
+      },
+      "hybrid_plain_no_diversify": {
+        "precision_at_k": 0.0425,
+        "coverage_at_k": 0.7417,
+        "diversity_at_k": 0.1183
+      },
+      "popularity_baseline": {
+        "precision_at_k": 0.0009,
+        "coverage_at_k": 0.0167,
+        "diversity_at_k": 0.7372
+      },
+      "n_evaluated_jobs": 327
+    }
+  }
+}

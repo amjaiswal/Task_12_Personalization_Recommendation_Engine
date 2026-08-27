@@ -1,0 +1,351 @@
+job_id,company_id,title,primary_cluster,skills,seniority,location,salary_band
+J0000,C010,Data Scientist,data,airflow;gcp;nlp;pytorch;spark;tableau;tensorflow,junior,Bengaluru,L1
+J0001,C000,Associate PM,product,figma;product-management;recruiting;sql;tableau,junior,Delhi-NCR,L4
+J0002,C026,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi;typescript,intern,Delhi-NCR,L3
+J0003,C009,Backend Engineer,backend,ci-cd;docker;kubernetes;python;sql,junior,Bengaluru,L3
+J0004,C029,Data Scientist,data,nlp;pytorch;spark,junior,Chennai,L1
+J0005,C053,Recruiter,hr,computer-vision;excel;hr-ops;recruiting,intern,Mumbai,L4
+J0006,C044,Mobile Engineer,mobile,ios;kotlin;swift,junior,Chennai,L3
+J0007,C033,Senior PM,product,figma;product-management;sql;tableau,junior,Bengaluru,L2
+J0008,C012,Senior PM,product,figma;sql;tableau,junior,Mumbai,L3
+J0009,C000,Mobile Engineer,mobile,android;ios;kotlin;swift,junior,Remote,L3
+J0010,C007,SDE - Backend,backend,ci-cd;go;java,junior,Delhi-NCR,L4
+J0011,C051,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi,intern,Chennai,L4
+J0012,C053,SDE - Backend,backend,aws;azure;docker;go;java;python,intern,Mumbai,L1
+J0013,C024,Enterprise AE,sales,excel;sales;salesforce,junior,Chennai,L3
+J0014,C045,Sales Development Rep,sales,excel;flask;sales;salesforce,mid,Bengaluru,L1
+J0015,C050,Account Executive,sales,excel;sales;salesforce,junior,Remote,L2
+J0016,C021,Mobile Engineer,mobile,android;ios;javascript;kotlin;swift,mid,Hyderabad,L4
+J0017,C000,React Developer,frontend,figma;javascript;typescript,intern,Pune,L1
+J0018,C001,Product Manager,product,figma;product-management;sql;tableau,intern,Chennai,L4
+J0019,C017,Frontend Engineer,frontend,c++;figma;graphql;javascript;react,junior,Remote,L3
+J0020,C009,Senior PM,product,figma;product-management;sql;tableau,senior,Pune,L2
+J0021,C030,SDE - Backend,backend,java;python;sql;swift,intern,Bengaluru,L4
+J0022,C019,Enterprise AE,sales,excel;sales;salesforce,junior,Delhi-NCR,L4
+J0023,C029,React Developer,frontend,figma;graphql;javascript;react;typescript,mid,Hyderabad,L2
+J0024,C050,Sales Development Rep,sales,excel;sales;salesforce,mid,Hyderabad,L2
+J0025,C049,Associate PM,product,figma;product-management;sql;tableau,intern,Pune,L3
+J0026,C025,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi;recruiting,intern,Hyderabad,L4
+J0027,C034,Enterprise AE,sales,excel;hr-ops;sales;salesforce,junior,Hyderabad,L3
+J0028,C052,React Developer,frontend,figma;javascript;react,intern,Chennai,L4
+J0029,C031,Enterprise AE,sales,excel;sales;salesforce,junior,Chennai,L1
+J0030,C042,MLOps Engineer,data,airflow;pytorch;spark;sql;tableau;tensorflow,mid,Delhi-NCR,L3
+J0031,C045,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,mid,Chennai,L3
+J0032,C023,Backend Engineer,backend,ci-cd;go;java;kubernetes;python,senior,Remote,L4
+J0033,C045,Sales Development Rep,sales,excel;sales;salesforce,intern,Hyderabad,L2
+J0034,C035,iOS Engineer,mobile,accounting;android;ios;kotlin;swift,intern,Pune,L2
+J0035,C042,Accountant,finance,accounting;excel;finance-modeling;powerbi,senior,Delhi-NCR,L4
+J0036,C029,MLOps Engineer,data,airflow;nlp;python;spark;sql;tensorflow,intern,Delhi-NCR,L2
+J0037,C026,Senior PM,product,figma;product-management;sql;tableau,junior,Delhi-NCR,L1
+J0038,C046,Data Analyst,data,airflow;nlp;python;pytorch;sql;tableau,junior,Delhi-NCR,L1
+J0039,C039,Product Manager,product,figma;product-management;sql;tableau,intern,Mumbai,L4
+J0040,C051,Enterprise AE,sales,excel;sales;salesforce,junior,Remote,L2
+J0041,C042,Platform Engineer,backend,aws;python;react;sql,mid,Chennai,L3
+J0042,C008,Associate PM,product,product-management;sql;tableau,intern,Delhi-NCR,L2
+J0043,C023,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi,intern,Pune,L2
+J0044,C053,MLOps Engineer,data,c++;nlp;sql;tableau;tensorflow,intern,Pune,L3
+J0045,C003,Frontend Engineer,frontend,figma;graphql;javascript;react;typescript,junior,Delhi-NCR,L4
+J0046,C016,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi,mid,Delhi-NCR,L3
+J0047,C039,Recruiter,hr,excel;hr-ops;recruiting,senior,Mumbai,L4
+J0048,C049,FP&A Analyst,finance,accounting;excel;finance-modeling;powerbi,junior,Delhi-NCR,L1
+J0049,C000,React Developer,frontend,figma;javascript;react,intern,Bengaluru,L3
+J0050,C012,Product Manager,product,figma;product-management;sql;tableau,mid,Bengaluru,L4
+J0051,C007,ML Engineer,data,airflow;nlp;python;pytorch;tensorflow,junior,Mumbai,L4
+J0052,C016,Account Executive,sales,excel;nlp;sales;salesforce,junior,Bengaluru,L4
+J0053,C031,Frontend Engineer,frontend,accounting;figma;graphql;javascript;react;typescript,junior,Pune,L4
+J0054,C006,Senior PM,product,figma;product-management;sql;tableau,junior,Pune,L1
+J0055,C017,HR Business Partner,hr,excel;hr-ops;recruiting,junior,Hyderabad,L1
+J0056,C000,iOS Engineer,mobile,ios;kotlin;swift,intern,Delhi-NCR,L1
+J0057,C034,Sales Development Rep,sales,excel;javascript;sales;salesforce,mid,Hyderabad,L2
+J0058,C044,Senior PM,product,figma;product-management;spark;sql;tableau,junior,Pune,L2
+J0059,C024,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi;typescript,junior,Mumbai,L1
+J0060,C007,Recruiter,hr,excel;hr-ops;recruiting,junior,Pune,L2
+J0061,C041,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi;typescript,mid,Mumbai,L1
+J0062,C039,Financial Analyst,finance,accounting;excel;powerbi;spark,mid,Hyderabad,L3
+J0063,C020,HR Business Partner,hr,excel;hr-ops;recruiting,mid,Mumbai,L1
+J0064,C017,UI Engineer,frontend,figma;graphql;javascript;react;seo;typescript,mid,Remote,L4
+J0065,C001,MLOps Engineer,data,python;sql;tableau,mid,Delhi-NCR,L3
+J0066,C044,Recruiter,hr,excel;hr-ops;recruiting,mid,Hyderabad,L2
+J0067,C039,Data Scientist,data,python;pytorch;spark;tableau,intern,Pune,L2
+J0068,C007,Mobile Engineer,mobile,android;aws;ios;kotlin;swift,staff,Chennai,L2
+J0069,C031,Financial Analyst,finance,accounting;excel;finance-modeling;nlp;powerbi,junior,Mumbai,L4
+J0070,C006,Backend Engineer,backend,aws;ci-cd;python;sql;tensorflow,junior,Delhi-NCR,L4
+J0071,C026,Account Executive,sales,excel;sales;salesforce;tensorflow,intern,Delhi-NCR,L4
+J0072,C024,Mobile Engineer,mobile,android;ios;kotlin;swift,junior,Hyderabad,L2
+J0073,C023,HR Business Partner,hr,excel;hr-ops;recruiting,junior,Bengaluru,L3
+J0074,C002,ML Engineer,data,airflow;nlp;rust;tableau,junior,Bengaluru,L3
+J0075,C050,ML Engineer,data,airflow;nlp;pytorch;sql,junior,Bengaluru,L4
+J0076,C017,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi,mid,Pune,L4
+J0077,C002,Platform Engineer,backend,aws;kubernetes;sql,junior,Chennai,L1
+J0078,C031,Financial Analyst,finance,accounting;excel;finance-modeling;node;powerbi,junior,Pune,L4
+J0079,C010,Senior PM,product,figma;product-management;sql;tableau,mid,Hyderabad,L2
+J0080,C040,Enterprise AE,sales,computer-vision;excel;sales;salesforce,intern,Delhi-NCR,L2
+J0081,C039,React Developer,frontend,android;figma;javascript;react,junior,Hyderabad,L1
+J0082,C023,Account Executive,sales,excel;sales;salesforce,mid,Delhi-NCR,L4
+J0083,C048,Mobile Engineer,mobile,android;ios;kotlin;react;swift,mid,Mumbai,L3
+J0084,C031,Accountant,finance,accounting;ci-cd;excel;finance-modeling;powerbi,intern,Pune,L1
+J0085,C011,Talent Acquisition Specialist,hr,azure;excel;hr-ops;recruiting,junior,Hyderabad,L2
+J0086,C033,iOS Engineer,mobile,android;ios;kotlin;swift,junior,Pune,L3
+J0087,C004,Android Engineer,mobile,android;ios;kotlin;swift,junior,Delhi-NCR,L4
+J0088,C019,Accountant,finance,accounting;excel;finance-modeling;powerbi,intern,Chennai,L1
+J0089,C022,Data Analyst,data,nlp;python;pytorch;spark;sql;tableau,intern,Chennai,L2
+J0090,C015,ML Engineer,data,nlp;python;pytorch;spark;sql;tensorflow,senior,Mumbai,L2
+J0091,C028,Enterprise AE,sales,excel;sales;salesforce,senior,Hyderabad,L4
+J0092,C029,Data Analyst,data,airflow;pytorch;spark;sql;tableau,mid,Pune,L4
+J0093,C008,SDE - Backend,backend,aws;python;sql,junior,Bengaluru,L4
+J0094,C005,Account Executive,sales,excel;sales;salesforce;terraform,intern,Delhi-NCR,L1
+J0095,C012,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,mid,Delhi-NCR,L4
+J0096,C024,Sales Development Rep,sales,excel;sales;salesforce,intern,Hyderabad,L4
+J0097,C018,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi;product-management,mid,Chennai,L3
+J0098,C037,React Developer,frontend,figma;graphql;ios;javascript;react;typescript,junior,Mumbai,L4
+J0099,C052,Platform Engineer,backend,aws;ci-cd;docker;java;python;sql,junior,Bengaluru,L3
+J0100,C040,Senior PM,product,computer-vision;figma;product-management;sql;tableau,mid,Hyderabad,L1
+J0101,C037,Sales Development Rep,sales,excel;sales;salesforce,intern,Delhi-NCR,L1
+J0102,C010,Associate PM,product,figma;product-management;sql;tableau,junior,Delhi-NCR,L3
+J0103,C018,Platform Engineer,backend,docker;kubernetes;sql,junior,Remote,L2
+J0104,C020,Sales Development Rep,sales,excel;sales;salesforce,mid,Mumbai,L2
+J0105,C008,SDE - Backend,backend,ci-cd;docker;go;kubernetes;sql,intern,Bengaluru,L1
+J0106,C009,Mobile Engineer,mobile,android;gcp;ios;kotlin,intern,Pune,L4
+J0107,C019,Enterprise AE,sales,excel;flask;sales;salesforce,junior,Pune,L1
+J0108,C008,Android Engineer,mobile,android;ios;kotlin;swift,junior,Chennai,L1
+J0109,C001,React Developer,frontend,figma;graphql;javascript;react;typescript,junior,Mumbai,L1
+J0110,C019,Frontend Engineer,frontend,azure;figma;graphql;javascript;typescript,intern,Chennai,L3
+J0111,C022,Account Executive,sales,excel;sales;salesforce,intern,Chennai,L1
+J0112,C045,Mobile Engineer,mobile,android;ios;kotlin,junior,Remote,L2
+J0113,C043,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi,mid,Hyderabad,L1
+J0114,C007,Sales Development Rep,sales,excel;figma;sales;salesforce,intern,Pune,L4
+J0115,C029,Senior PM,product,figma;product-management;sql;tableau,junior,Hyderabad,L2
+J0116,C053,React Developer,frontend,figma;graphql;javascript;react,mid,Remote,L1
+J0117,C009,React Developer,frontend,figma;graphql;javascript;react;typescript,intern,Bengaluru,L3
+J0118,C038,Android Engineer,mobile,android;ios;kotlin;swift,mid,Delhi-NCR,L4
+J0119,C032,Accountant,finance,accounting;excel;finance-modeling;powerbi,intern,Bengaluru,L2
+J0120,C006,Platform Engineer,backend,aws;go;sql,junior,Bengaluru,L3
+J0121,C048,Frontend Engineer,frontend,figma;graphql;javascript;react;typescript,intern,Remote,L3
+J0122,C048,Backend Engineer,backend,aws;ci-cd;docker;go;python;sql;tableau,mid,Delhi-NCR,L3
+J0123,C031,MLOps Engineer,data,airflow;nlp;pytorch;tensorflow,junior,Remote,L4
+J0124,C030,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi,intern,Mumbai,L3
+J0125,C001,SDE - Backend,backend,ci-cd;go;kubernetes,junior,Delhi-NCR,L1
+J0126,C024,Sales Development Rep,sales,accounting;excel;sales;salesforce,mid,Mumbai,L1
+J0127,C019,Frontend Engineer,frontend,figma;graphql;javascript;react;typescript,mid,Chennai,L4
+J0128,C017,HR Business Partner,hr,excel;hr-ops;recruiting,mid,Chennai,L4
+J0129,C044,UI Engineer,frontend,figma;flask;graphql;react;typescript,junior,Mumbai,L4
+J0130,C031,Android Engineer,mobile,android;ios;kotlin;swift,intern,Hyderabad,L2
+J0131,C045,UI Engineer,frontend,figma;react;salesforce;typescript,intern,Hyderabad,L4
+J0132,C022,iOS Engineer,mobile,android;ios;kotlin;swift,junior,Mumbai,L4
+J0133,C001,ML Engineer,data,airflow;nlp;pytorch;spark;tableau;tensorflow,intern,Remote,L4
+J0134,C033,Backend Engineer,backend,aws;docker;kubernetes;sql,junior,Chennai,L1
+J0135,C054,iOS Engineer,mobile,android;ios;kotlin;swift,mid,Bengaluru,L4
+J0136,C007,iOS Engineer,mobile,android;ios;kotlin;swift,junior,Pune,L2
+J0137,C017,ML Engineer,data,nlp;pytorch;spark,junior,Bengaluru,L1
+J0138,C050,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi,senior,Pune,L4
+J0139,C015,Data Scientist,data,airflow;aws;python;pytorch,junior,Chennai,L3
+J0140,C053,Enterprise AE,sales,airflow;excel;sales;salesforce,intern,Mumbai,L4
+J0141,C016,Recruiter,hr,excel;hr-ops;recruiting,intern,Hyderabad,L4
+J0142,C017,iOS Engineer,mobile,android;ios;kotlin;swift,senior,Delhi-NCR,L1
+J0143,C016,Mobile Engineer,mobile,android;ios;kotlin;swift,intern,Bengaluru,L4
+J0144,C000,Talent Acquisition Specialist,hr,docker;excel;hr-ops;recruiting,mid,Hyderabad,L3
+J0145,C050,HR Business Partner,hr,excel;hr-ops;recruiting,intern,Chennai,L3
+J0146,C052,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,junior,Pune,L1
+J0147,C040,MLOps Engineer,data,airflow;python;spark;sql,junior,Pune,L1
+J0148,C015,ML Engineer,data,airflow;nlp;python;spark;sql;tensorflow,intern,Chennai,L3
+J0149,C012,Product Manager,product,figma;product-management;sql;tableau,junior,Remote,L2
+J0150,C001,SDE - Backend,backend,ci-cd;go;java;sql,mid,Bengaluru,L1
+J0151,C039,Talent Acquisition Specialist,hr,excel;hr-ops;powerbi;recruiting,intern,Pune,L1
+J0152,C049,Recruiter,hr,computer-vision;excel;hr-ops;recruiting,mid,Mumbai,L4
+J0153,C008,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,intern,Bengaluru,L4
+J0154,C026,Data Analyst,data,pytorch;spark;sql;tableau,junior,Hyderabad,L1
+J0155,C030,Backend Engineer,backend,aws;docker;java;kubernetes;sql,junior,Mumbai,L1
+J0156,C035,Frontend Engineer,frontend,figma;graphql;javascript;react;typescript,mid,Hyderabad,L3
+J0157,C035,Data Scientist,data,airflow;pytorch;sql;tableau,junior,Hyderabad,L2
+J0158,C020,React Developer,frontend,graphql;javascript;react,junior,Chennai,L3
+J0159,C027,Sales Development Rep,sales,excel;sales;salesforce,intern,Bengaluru,L3
+J0160,C048,FP&A Analyst,finance,accounting;excel;finance-modeling;javascript;powerbi,mid,Hyderabad,L3
+J0161,C045,MLOps Engineer,data,airflow;nlp;python;pytorch;spark;sql,junior,Hyderabad,L4
+J0162,C054,React Developer,frontend,javascript;react;typescript,junior,Delhi-NCR,L3
+J0163,C037,Android Engineer,mobile,android;ios;kotlin;swift,intern,Mumbai,L1
+J0164,C043,Associate PM,product,finance-modeling;product-management;sql;tableau,mid,Hyderabad,L4
+J0165,C038,Senior PM,product,figma;product-management;sql,junior,Delhi-NCR,L2
+J0166,C003,Android Engineer,mobile,android;ios;kotlin;tensorflow,junior,Chennai,L4
+J0167,C001,Frontend Engineer,frontend,figma;graphql;javascript;typescript,intern,Chennai,L4
+J0168,C043,Product Manager,product,figma;product-management;sql;tableau,intern,Remote,L4
+J0169,C048,React Developer,frontend,figma;graphql;javascript;react;rust;typescript,intern,Hyderabad,L2
+J0170,C031,Data Scientist,data,airflow;gcp;nlp;python;spark;tableau,intern,Delhi-NCR,L3
+J0171,C033,iOS Engineer,mobile,android;ios;kotlin;swift,junior,Remote,L4
+J0172,C006,Talent Acquisition Specialist,hr,excel;finance-modeling;hr-ops;recruiting,intern,Hyderabad,L2
+J0173,C053,MLOps Engineer,data,airflow;recruiting;sql;tensorflow,junior,Delhi-NCR,L4
+J0174,C039,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi,junior,Pune,L1
+J0175,C007,HR Business Partner,hr,excel;hr-ops;recruiting,intern,Chennai,L4
+J0176,C039,Senior PM,product,aws;figma;product-management;sql;tableau,mid,Chennai,L1
+J0177,C054,Android Engineer,mobile,android;ios;kotlin;swift,intern,Delhi-NCR,L2
+J0178,C019,React Developer,frontend,figma;javascript;typescript,junior,Hyderabad,L4
+J0179,C001,Accountant,finance,accounting;excel;finance-modeling;powerbi,intern,Pune,L4
+J0180,C054,Recruiter,hr,excel;hr-ops;recruiting,intern,Remote,L4
+J0181,C045,Android Engineer,mobile,ios;kotlin;swift,junior,Mumbai,L4
+J0182,C007,Accountant,finance,accounting;excel;finance-modeling;powerbi,intern,Hyderabad,L3
+J0183,C014,FP&A Analyst,finance,accounting;excel;finance-modeling;powerbi,junior,Delhi-NCR,L4
+J0184,C053,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,mid,Pune,L4
+J0185,C011,ML Engineer,data,airflow;python;tableau;tensorflow,intern,Bengaluru,L1
+J0186,C022,Backend Engineer,backend,ci-cd;go;kubernetes;python,mid,Remote,L2
+J0187,C035,Frontend Engineer,frontend,figma;graphql;javascript;react;typescript,intern,Chennai,L1
+J0188,C028,Backend Engineer,backend,aws;java;kubernetes;sql,mid,Bengaluru,L1
+J0189,C023,Android Engineer,mobile,android;ios;kotlin;swift,intern,Mumbai,L2
+J0190,C054,Frontend Engineer,frontend,android;graphql;javascript;react;typescript,mid,Delhi-NCR,L4
+J0191,C040,Enterprise AE,sales,excel;graphql;sales;salesforce,staff,Hyderabad,L4
+J0192,C054,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi,intern,Hyderabad,L2
+J0193,C003,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,junior,Delhi-NCR,L3
+J0194,C025,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,mid,Remote,L2
+J0195,C028,Recruiter,hr,excel;hr-ops;recruiting,intern,Chennai,L4
+J0196,C019,iOS Engineer,mobile,android;ios;kotlin;swift,mid,Chennai,L2
+J0197,C001,SDE - Backend,backend,ci-cd;go;kubernetes;python;sql,mid,Chennai,L3
+J0198,C040,Senior PM,product,figma;product-management;tableau,intern,Bengaluru,L2
+J0199,C019,Sales Development Rep,sales,excel;sales;salesforce,junior,Remote,L2
+J0200,C029,Sales Development Rep,sales,excel;sales;salesforce,mid,Hyderabad,L2
+J0201,C004,Accountant,finance,accounting;excel;finance-modeling;powerbi,mid,Delhi-NCR,L4
+J0202,C052,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,mid,Pune,L2
+J0203,C007,Enterprise AE,sales,excel;sales;salesforce,mid,Pune,L2
+J0204,C023,React Developer,frontend,figma;graphql;javascript;react;typescript,junior,Mumbai,L3
+J0205,C011,Mobile Engineer,mobile,android;ios;kotlin;swift,mid,Hyderabad,L4
+J0206,C036,Associate PM,product,figma;product-management;sql;tableau,intern,Bengaluru,L3
+J0207,C051,UI Engineer,frontend,figma;graphql;javascript;react;typescript,junior,Hyderabad,L3
+J0208,C010,UI Engineer,frontend,figma;graphql;javascript;react;typescript,junior,Remote,L1
+J0209,C048,iOS Engineer,mobile,android;kotlin;swift,intern,Mumbai,L2
+J0210,C053,iOS Engineer,mobile,android;ios;swift,intern,Pune,L3
+J0211,C011,Talent Acquisition Specialist,hr,aws;excel;hr-ops;recruiting,intern,Pune,L2
+J0212,C009,Product Manager,product,figma;product-management;sql;tableau,mid,Mumbai,L2
+J0213,C045,Backend Engineer,backend,go;java;kubernetes;python;sql,senior,Mumbai,L4
+J0214,C003,UI Engineer,frontend,ci-cd;figma;graphql;javascript;typescript,junior,Remote,L4
+J0215,C030,Frontend Engineer,frontend,figma;graphql;javascript;react;typescript,senior,Delhi-NCR,L2
+J0216,C036,Senior PM,product,figma;product-management;sql;tableau,junior,Hyderabad,L4
+J0217,C000,Platform Engineer,backend,ci-cd;go;kubernetes;python;sql,junior,Chennai,L4
+J0218,C053,Enterprise AE,sales,excel;sales;salesforce,intern,Hyderabad,L1
+J0219,C046,Data Analyst,data,airflow;nlp;pytorch;spark;tableau;tensorflow;terraform,intern,Mumbai,L2
+J0220,C021,Sales Development Rep,sales,excel;sales;salesforce,mid,Pune,L1
+J0221,C026,MLOps Engineer,data,nlp;python;pytorch;spark;sql;tensorflow,senior,Pune,L3
+J0222,C052,Recruiter,hr,excel;hr-ops;recruiting,intern,Hyderabad,L1
+J0223,C047,Android Engineer,mobile,android;ios;kotlin;swift,intern,Bengaluru,L2
+J0224,C023,FP&A Analyst,finance,accounting;excel;finance-modeling;powerbi,mid,Remote,L4
+J0225,C035,ML Engineer,data,powerbi;python;pytorch;sql;tableau,junior,Chennai,L2
+J0226,C012,Senior PM,product,figma;product-management;sql;tableau,junior,Mumbai,L4
+J0227,C017,HR Business Partner,hr,excel;hr-ops;recruiting,junior,Bengaluru,L1
+J0228,C026,Associate PM,product,figma;product-management;sql;tableau,intern,Hyderabad,L1
+J0229,C012,Android Engineer,mobile,android;ios;kotlin;swift,junior,Chennai,L1
+J0230,C053,Account Executive,sales,excel;sales;salesforce,junior,Chennai,L4
+J0231,C040,React Developer,frontend,figma;graphql;javascript,junior,Chennai,L1
+J0232,C003,Data Analyst,data,nlp;python;pytorch;sql;tableau;tensorflow,mid,Hyderabad,L1
+J0233,C014,Recruiter,hr,excel;hr-ops;recruiting,intern,Remote,L1
+J0234,C041,Sales Development Rep,sales,excel;hr-ops;sales;salesforce,senior,Delhi-NCR,L1
+J0235,C036,Android Engineer,mobile,android;gcp;ios;kotlin;swift,intern,Chennai,L1
+J0236,C008,SDE - Backend,backend,aws;ci-cd;docker;java;kubernetes,junior,Remote,L3
+J0237,C023,Product Manager,product,figma;product-management;sql;tableau,mid,Bengaluru,L2
+J0238,C021,UI Engineer,frontend,figma;graphql;javascript;react;typescript,junior,Bengaluru,L1
+J0239,C050,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi,mid,Bengaluru,L2
+J0240,C047,FP&A Analyst,finance,accounting;excel;finance-modeling;powerbi,junior,Pune,L3
+J0241,C035,Backend Engineer,backend,aws;ci-cd;java;sql,intern,Mumbai,L1
+J0242,C012,Platform Engineer,backend,aws;docker;java;kubernetes,junior,Bengaluru,L3
+J0243,C001,UI Engineer,frontend,figma;graphql;javascript;typescript,mid,Bengaluru,L3
+J0244,C042,Enterprise AE,sales,excel;gcp;sales;salesforce,mid,Chennai,L2
+J0245,C034,iOS Engineer,mobile,android;ios;kotlin;swift,mid,Chennai,L2
+J0246,C050,Senior PM,product,figma;product-management;sql;tableau,junior,Chennai,L4
+J0247,C010,UI Engineer,frontend,figma;graphql;javascript;react;typescript,mid,Mumbai,L4
+J0248,C030,FP&A Analyst,finance,accounting;excel;finance-modeling,junior,Bengaluru,L4
+J0249,C019,iOS Engineer,mobile,android;ios;kotlin;node;swift,mid,Mumbai,L4
+J0250,C014,Enterprise AE,sales,excel;sales;salesforce,intern,Mumbai,L4
+J0251,C017,Sales Development Rep,sales,excel;react;sales;salesforce,intern,Mumbai,L1
+J0252,C053,Product Manager,product,figma;product-management;sql;tableau,intern,Remote,L2
+J0253,C012,Enterprise AE,sales,excel;hr-ops;sales;salesforce,junior,Bengaluru,L3
+J0254,C049,Platform Engineer,backend,airflow;aws;docker;java;kubernetes;python;sql,intern,Hyderabad,L2
+J0255,C046,Accountant,finance,accounting;excel;finance-modeling;powerbi,senior,Delhi-NCR,L4
+J0256,C028,iOS Engineer,mobile,android;ios;kotlin;swift,intern,Chennai,L3
+J0257,C014,Sales Development Rep,sales,excel;sales;salesforce,junior,Pune,L1
+J0258,C009,MLOps Engineer,data,airflow;nlp;python;pytorch;tableau;tensorflow,staff,Mumbai,L4
+J0259,C005,Product Manager,product,figma;product-management;spark;tableau,junior,Pune,L4
+J0260,C013,Product Manager,product,figma;product-management;sql;tableau,junior,Hyderabad,L4
+J0261,C007,ML Engineer,data,airflow;nlp;python;sql;tableau;tensorflow,mid,Mumbai,L4
+J0262,C010,FP&A Analyst,finance,accounting;excel;finance-modeling;powerbi,intern,Hyderabad,L1
+J0263,C038,HR Business Partner,hr,excel;hr-ops;recruiting,intern,Pune,L1
+J0264,C041,Senior PM,product,content-writing;figma;product-management;sql;tableau,mid,Delhi-NCR,L4
+J0265,C024,FP&A Analyst,finance,accounting;excel;finance-modeling;powerbi,intern,Bengaluru,L3
+J0266,C042,Senior PM,product,figma;product-management;sql;tableau,mid,Remote,L3
+J0267,C028,HR Business Partner,hr,excel;hr-ops;recruiting;seo,intern,Delhi-NCR,L4
+J0268,C021,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,junior,Bengaluru,L3
+J0269,C031,Accountant,finance,accounting;excel;powerbi,intern,Hyderabad,L2
+J0270,C052,Financial Analyst,finance,accounting;finance-modeling;powerbi,junior,Hyderabad,L2
+J0271,C042,Frontend Engineer,frontend,figma;graphql;javascript;react;typescript,mid,Delhi-NCR,L2
+J0272,C044,FP&A Analyst,finance,excel;finance-modeling;powerbi,mid,Remote,L1
+J0273,C049,Platform Engineer,backend,docker;go;java;kotlin;sql,junior,Pune,L1
+J0274,C052,Account Executive,sales,excel;sales;salesforce,mid,Pune,L3
+J0275,C035,Enterprise AE,sales,excel;sales;salesforce,mid,Pune,L2
+J0276,C006,iOS Engineer,mobile,android;finance-modeling;ios;kotlin;swift,junior,Chennai,L3
+J0277,C002,Account Executive,sales,excel;sales;salesforce,junior,Pune,L2
+J0278,C006,Senior PM,product,figma;product-management;sql;tableau,intern,Delhi-NCR,L4
+J0279,C021,Frontend Engineer,frontend,aws;figma;graphql;javascript;react;typescript,intern,Mumbai,L2
+J0280,C048,HR Business Partner,hr,airflow;excel;hr-ops;recruiting,junior,Delhi-NCR,L1
+J0281,C046,Mobile Engineer,mobile,android;ios;kotlin;swift,junior,Chennai,L1
+J0282,C041,HR Business Partner,hr,excel;hr-ops;recruiting,mid,Delhi-NCR,L2
+J0283,C038,iOS Engineer,mobile,android;ios;kotlin;swift,intern,Pune,L2
+J0284,C040,Backend Engineer,backend,aws;go;kubernetes,senior,Bengaluru,L2
+J0285,C027,UI Engineer,frontend,figma;graphql;javascript;react;typescript,junior,Remote,L2
+J0286,C018,Product Manager,product,figma;product-management;sql;tableau,intern,Hyderabad,L4
+J0287,C032,Recruiter,hr,excel;hr-ops;recruiting,intern,Hyderabad,L1
+J0288,C038,Product Manager,product,figma;product-management;sql;tableau,intern,Remote,L4
+J0289,C021,Frontend Engineer,frontend,figma;graphql;javascript;react;typescript,junior,Delhi-NCR,L3
+J0290,C025,FP&A Analyst,finance,accounting;excel;finance-modeling;powerbi,senior,Pune,L1
+J0291,C036,HR Business Partner,hr,excel;hr-ops;recruiting,intern,Hyderabad,L3
+J0292,C041,Backend Engineer,backend,ci-cd;go;kubernetes;python,intern,Delhi-NCR,L2
+J0293,C038,Associate PM,product,figma;node;product-management;sql;tableau,mid,Delhi-NCR,L4
+J0294,C045,Recruiter,hr,excel;flask;hr-ops;recruiting,intern,Remote,L4
+J0295,C046,Associate PM,product,figma;product-management;sql,intern,Mumbai,L2
+J0296,C044,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,intern,Delhi-NCR,L3
+J0297,C010,HR Business Partner,hr,excel;hr-ops;recruiting,staff,Remote,L1
+J0298,C036,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi,junior,Remote,L1
+J0299,C005,Data Analyst,data,java;nlp;python;spark,intern,Remote,L2
+J0300,C031,Financial Analyst,finance,accounting;excel;finance-modeling;powerbi;python,junior,Hyderabad,L3
+J0301,C030,Accountant,finance,accounting;excel;finance-modeling;powerbi,junior,Mumbai,L4
+J0302,C039,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,mid,Bengaluru,L1
+J0303,C033,React Developer,frontend,figma;graphql;react;typescript,junior,Delhi-NCR,L2
+J0304,C040,Backend Engineer,backend,docker;figma;go;kubernetes;python;sql,senior,Hyderabad,L1
+J0305,C027,Sales Development Rep,sales,excel;sales;salesforce,junior,Delhi-NCR,L2
+J0306,C008,SDE - Backend,backend,docker;finance-modeling;go;java;kubernetes;python;sql,junior,Delhi-NCR,L1
+J0307,C027,UI Engineer,frontend,figma;react;typescript,junior,Bengaluru,L3
+J0308,C042,FP&A Analyst,finance,accounting;excel;finance-modeling;powerbi,junior,Chennai,L1
+J0309,C024,Enterprise AE,sales,aws;excel;sales;salesforce,junior,Mumbai,L1
+J0310,C005,Frontend Engineer,frontend,figma;javascript;react,intern,Hyderabad,L1
+J0311,C003,Senior PM,product,figma;product-management;sql;tableau,mid,Chennai,L2
+J0312,C006,iOS Engineer,mobile,android;ios;kotlin;swift,intern,Bengaluru,L3
+J0313,C047,Data Scientist,data,python;pytorch;spark;tableau;tensorflow,mid,Delhi-NCR,L4
+J0314,C031,Android Engineer,mobile,android;ios;kotlin;swift,intern,Pune,L2
+J0315,C046,Accountant,finance,accounting;excel;finance-modeling;powerbi,staff,Hyderabad,L3
+J0316,C025,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,mid,Chennai,L1
+J0317,C029,Senior PM,product,figma;product-management;sql;tableau,mid,Bengaluru,L2
+J0318,C047,Mobile Engineer,mobile,ios;kotlin;swift,intern,Bengaluru,L1
+J0319,C022,React Developer,frontend,figma;javascript;react;typescript,intern,Bengaluru,L4
+J0320,C002,iOS Engineer,mobile,android;ios;kotlin;swift,mid,Delhi-NCR,L4
+J0321,C040,Senior PM,product,figma;product-management;sql;tableau,mid,Delhi-NCR,L2
+J0322,C037,Platform Engineer,backend,go;kubernetes;sql,intern,Delhi-NCR,L4
+J0323,C036,Product Manager,product,product-management;sql;tableau,intern,Delhi-NCR,L1
+J0324,C035,Recruiter,hr,excel;hr-ops;recruiting,mid,Pune,L2
+J0325,C000,MLOps Engineer,data,python;pytorch;sql;tableau;tensorflow,intern,Pune,L3
+J0326,C005,Platform Engineer,backend,docker;java;kubernetes;python,mid,Remote,L3
+J0327,C008,FP&A Analyst,finance,accounting;excel;finance-modeling;powerbi,junior,Delhi-NCR,L1
+J0328,C002,Android Engineer,mobile,android;content-writing;ios;kotlin;swift,junior,Hyderabad,L1
+J0329,C016,Associate PM,product,figma;product-management;sql;tableau,mid,Delhi-NCR,L2
+J0330,C004,Mobile Engineer,mobile,android;ios;kotlin;swift,intern,Mumbai,L4
+J0331,C001,Recruiter,hr,excel;hr-ops;recruiting,intern,Delhi-NCR,L4
+J0332,C021,React Developer,frontend,figma;graphql;javascript;react;typescript,intern,Bengaluru,L4
+J0333,C050,Frontend Engineer,frontend,c++;figma;graphql;react;typescript,intern,Delhi-NCR,L3
+J0334,C038,Associate PM,product,figma;product-management;sql;tableau,junior,Mumbai,L1
+J0335,C042,ML Engineer,data,nlp;pytorch;seo;spark;tensorflow,junior,Mumbai,L2
+J0336,C045,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,intern,Remote,L2
+J0337,C040,Product Manager,product,figma;product-management;sql;tableau;tensorflow,junior,Pune,L2
+J0338,C005,Platform Engineer,backend,aws;docker;kubernetes,junior,Bengaluru,L4
+J0339,C032,FP&A Analyst,finance,accounting;excel;powerbi,intern,Delhi-NCR,L1
+J0340,C044,Recruiter,hr,excel;hr-ops;recruiting,intern,Chennai,L2
+J0341,C004,Data Analyst,data,airflow;python;tableau;tensorflow,junior,Mumbai,L1
+J0342,C043,Account Executive,sales,excel;python;sales;salesforce,junior,Delhi-NCR,L4
+J0343,C019,Mobile Engineer,mobile,ios;kotlin;python;swift,mid,Remote,L4
+J0344,C019,Enterprise AE,sales,excel;figma;sales;salesforce,junior,Bengaluru,L1
+J0345,C026,Data Scientist,data,airflow;nlp;python;spark;sql;tensorflow,junior,Mumbai,L3
+J0346,C011,Talent Acquisition Specialist,hr,excel;hr-ops;recruiting,intern,Pune,L3
+J0347,C007,Android Engineer,mobile,android;ios;kotlin;swift,junior,Pune,L2
+J0348,C030,Android Engineer,mobile,android;ios;kotlin;swift,staff,Chennai,L4
+J0349,C008,HR Business Partner,hr,excel;hr-ops;recruiting,intern,Pune,L2
